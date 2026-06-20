@@ -1,0 +1,19 @@
+---
+description: "Vue + C# 编码风格规范"
+globs: ["src/**/*"]
+alwaysApply: false
+---
+
+## C# 规范
+- 使用文件作用域命名空间（file-scoped namespace）
+- 优先使用 record 定义 DTO
+- 异步方法以 Async 结尾
+- Controller 只做参数校验和路由，业务逻辑放 Service
+- 所有 Controller 方法必须有 XML 注释（供 Swagger 用）
+
+## Vue 规范
+- 使用 `<script setup lang="ts">` 语法
+- 组件文件名 PascalCase
+- Props 使用 `defineProps<T>()` 类型定义
+- API 调用统一放在 `src/api/` 目录下
+- Composable 函数以 `use` 开头

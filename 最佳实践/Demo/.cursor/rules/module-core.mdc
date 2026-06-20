@@ -1,0 +1,9 @@
+---
+description: "堆垛机核心模块特殊约定"
+globs: ["src/core/**/*", "src/backend/Services/**/*", "src/backend/Models/**/*"]
+alwaysApply: false
+---
+
+- 堆垛机状态变更必须通过状态机流转，禁止直接修改状态字段
+- 所有堆垛机指令下发前需校验当前状态是否允许该操作
+- 变更核心模型时需同步更新 docs/design/core-model.md

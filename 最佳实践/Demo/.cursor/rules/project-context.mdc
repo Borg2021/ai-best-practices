@@ -1,0 +1,23 @@
+---
+description: "堆垛机管理子系统项目背景和编码约定"
+alwaysApply: true
+---
+
+## 项目背景
+堆垛机管理调度系统，负责智能仓储中堆垛机的实时调度、路径规划、状态监控与异常告警。
+
+## 技术栈
+Vue 3 | C# ASP.NET Core 8 | PostgreSQL | Redis | RabbitMQ
+
+## 编码约定
+- 前端组件 PascalCase、函数 camelCase；后端类/方法 PascalCase、参数 camelCase
+- 注释语言：中文
+- 所有 API 遵循 RESTful 规范
+- 数据库操作必须通过 Service 层，Controller 不直接访问 Data 层
+
+## 行为底线（每次对话必读）
+- 只改必须改的行，不自动格式化、不重排 import、不顺便重构
+- 严格遵守项目现有命名/风格，不擅自替换方案
+- 每次只改一个模块，禁止跨目录批量修改
+- 文件放在已有目录，kebab-case 命名
+- 详细铁律见 docs/design/coding-principles.md

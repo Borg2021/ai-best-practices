@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/worktrees/
+
+# Cursor
+.cursor/rules/*.mdc
+!最佳实践/Demo/.cursor/rules/
